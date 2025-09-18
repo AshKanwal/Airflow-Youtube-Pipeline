@@ -52,12 +52,3 @@ flowchart TD
 - **Airflow Ready**: Fully schedulable DAGs with retries, failure alerts, and clean task separation.  
 - **Engagement Rate Calculation**: Computes likes/views ratio for each video on-the-fly.  
 
-## Stay Connected
-
-Stay up to date and follow us on my social media channels:
-
-- **[LinkedIn](https://www.linkedin.com/in/junaid-iqbal-4b0037215/)** – Connect with us professionally 
-
-Or reach out directly via email: **[email@example.com](mailto:junaidiqbalshah011@gmail.com)**
-
-
